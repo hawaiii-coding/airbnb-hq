@@ -4,7 +4,7 @@ Automation for Cong's Airbnb HCMC business: calendar feeds, live availability, c
 Secrets (iCal URLs, service-account keys) live in Google Secret Manager, never in this repo.
 
 ## Live Availability (Phase 1)
-Rebuilds the tracker tab **Live Availability** from the 13 Airbnb iCal feeds: per-listing nights for 60 days,
+Rebuilds the tracker tab **Live Availability** from the 14 Airbnb iCal feeds: per-listing nights for 60 days,
 apartment-level nights (1BR+2BR combined) and gaps (orphan nights, short gaps). A failed feed shows UNKNOWN,
 never OPEN. Writes only that tab, only on allow-listed spreadsheets, with readback.
 

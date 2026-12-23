@@ -126,6 +126,24 @@
         }
       ]
     },
+    "Lavida B2.27.01": {
+      "cleaner": "Thuy",
+      "default_config": "1BR",
+      "fees": {
+        "1BR": 80000
+      },
+      "_note": "New unit 2026-12-22 (Block B2, 1BR). Thuy at 80k per clean (owner 2026-12-20), not her usual 1BR rate.",
+      "display": "Lavida B2.27.01",
+      "listings": [
+        {
+          "feed": "l227",
+          "key": "LV_22701",
+          "listing_id": "1846155496515480310",
+          "config": "1BR",
+          "live_config": "1BR"
+        }
+      ]
+    },
     "Sunrise B34.06": {
       "cleaner": "Thuy",
       "default_config": "2BR",
