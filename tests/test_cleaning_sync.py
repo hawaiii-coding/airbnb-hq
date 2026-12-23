@@ -266,7 +266,7 @@ def test_feeds_config_defaults_to_shipped_mapping():
     from cleaning_sync import job
     p = job.feeds_config_path({})
     feeds = poller.load_feeds(p)["feeds"]
-    assert len(feeds) == 13 and all("url" not in f for f in feeds)
+    assert len(feeds) == 14 and all("url" not in f for f in feeds)
     assert job.feeds_config_path({"FEEDS_CONFIG": "/x.json"}) == "/x.json"
 
 
@@ -310,6 +310,8 @@ def test_display_names_and_1pn_2pn():
     assert RC.display("Lavida B1.1709", "2BR") == "Lavida B1.1709 (2PN)"
     assert RC.display("Sunrise B18.05", "2BR") == "Q7-B18.05 (2PN)"
     assert RC.display("Lavida B1.1319", None) == "Lavida B1.1319"
+    assert RC.display("Lavida B2.27.01", "1BR") == "Lavida B2.27.01"  # single config: no suffix
+    assert RC.fee("Lavida B2.27.01", "1BR") == 80000
     assert RC.display("Sunrise B9.28", "1BR") == "Q7-B9.28"          # alias -> Studio, single config: no suffix
     b = Booking("HMLLLL0000", "Lavida B1.1709", dt.date(2026, 11, 11), dt.date(2026, 11, 13), "RESERVED", config="1BR")
     row = ops_of(run_plan([], [b], covered={"Lavida B1.1709"}), "ADD")[0]["row"]
